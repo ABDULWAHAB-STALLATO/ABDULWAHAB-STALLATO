@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  BS Information Technology | PUCIT '27
+  BS Information Technology | PUCIT '28
 </p>
 
 ---
@@ -258,7 +258,7 @@ Completed the Hugging Face AI Agents Course, covering:
 
 ### Academic Education
 
-**BS Information Technology (2023–2027)**
+**BS Information Technology (2028)**
 
 Punjab University College of Information Technology  
 University of the Punjab, Lahore, Pakistan
